@@ -170,9 +170,9 @@ export const Header = ({ setActiveSection, activeSection }: TProps) => {
           </ul>
         </nav>
       </div>
-      <div className="mt-7 flex items-center gap-1">
+      <div className="mt-7 flex max-w-60 flex-wrap items-center gap-1">
         <ul
-          className="flex gap-1"
+          className="contents"
           aria-label="Social media"
         >
           {socials.map((social) => (
@@ -191,7 +191,7 @@ export const Header = ({ setActiveSection, activeSection }: TProps) => {
           ))}
         </ul>
         <span
-          className="mx-3 h-5 w-px bg-line"
+          className="mx-1 h-5 w-px shrink-0 bg-line"
           aria-hidden="true"
         />
         <ThemeToggle />

@@ -1,7 +1,9 @@
 import {
   FaAppStoreIos,
+  FaFacebook,
   FaGithub,
   FaGooglePlay,
+  FaInstagram,
   FaLinkedin,
   FaYoutube,
 } from 'react-icons/fa6'
@@ -28,6 +30,16 @@ export const socials: TSocial[] = [
     name: 'YouTube',
     url: youtubeChannel.url,
     icon: <FaYoutube className="h-5 w-5" />,
+  },
+  {
+    name: 'Instagram',
+    url: 'https://www.instagram.com/mr.ardeman/',
+    icon: <FaInstagram className="h-5 w-5" />,
+  },
+  {
+    name: 'Facebook',
+    url: 'https://www.facebook.com/MrArdeman',
+    icon: <FaFacebook className="h-5 w-5" />,
   },
   {
     name: 'Google Play',
