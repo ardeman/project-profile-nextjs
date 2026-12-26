@@ -111,11 +111,11 @@ export const projectDetails: TProjectDetails[] = [
     image: '/images/projects/bilahaksara.png',
     alt: 'Bilah Aksara landing page with pixel-art sunset, palm trees, and the game title over the water',
     problem:
-      'Tell a story-driven adventure on phones, with sea battles and deck combat that stay readable as pixel art.',
+      'Bring a story-driven open-world adventure to phones, with real-time stealth and combat that stay readable as pixel art and playable by touch.',
     contribution:
-      'A Godot 4 game for Android and iOS: story chapters from Era 1 through the Golden Age, sea steering and cannon fire, and deck fights with attack, parry, and dodge, in Indonesian and English.',
+      'A Godot 4 game for Android and iOS: one seamless island with outposts to free, sword and bow combat, stealth, branching skill trees, crafting, and side missions, voiced in Indonesian and English.',
     result:
-      'The full story spine is playable end to end. A public landing page introduces the game; builds are in closed testing on Play and TestFlight.',
+      'The story is playable end to end, with 30 chapters and five endings. Available on the App Store for iPhone; Android is in closed testing.',
   },
 
   {
