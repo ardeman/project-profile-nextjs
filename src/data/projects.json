@@ -1,17 +1,5 @@
 [
   {
-    "id": 1439288831,
-    "name": "project-pamerstudio-node",
-    "html_url": "https://github.com/ardeman/project-pamerstudio-node",
-    "description": "Promo videos and marketing for my apps, made with scripts, plus Pamer Studio on the web",
-    "homepage": "",
-    "language": "TypeScript",
-    "topics": [],
-    "fork": false,
-    "archived": false,
-    "license": null
-  },
-  {
     "id": 1444469678,
     "name": "project-tesbareng-react",
     "html_url": "https://github.com/ardeman/project-tesbareng-react",
