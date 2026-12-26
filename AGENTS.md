@@ -131,3 +131,4 @@ is the documentation date, not a claim about when a dependency was introduced.
 - 2026-10-15: Use cookieless Cloudflare Web Analytics injected by the Cloudflare proxy, plus DNS-verified Search Console, so visits are measured without cookies, a consent banner, or analytics code in the repository.
 - 2026-10-19: Key curated project details by repository and list featured names separately so a project leaving Selected work keeps its copy, screenshot, and demo in the archive.
 - 2026-11-18: Merge curated local projects (empty html_url hides Source) into the public GitHub list so private repos can appear on the portfolio without a GitHub link.
+- 2026-12-26: Publish the app list as a static JSON file with icons (`public/apps/`) so other apps can show it without a server or a store release.

@@ -1,0 +1,169 @@
+{
+  "categories": [
+    {
+      "id": "games",
+      "name": {
+        "id": "Game",
+        "en": "Games"
+      }
+    },
+    {
+      "id": "learning",
+      "name": {
+        "id": "Belajar",
+        "en": "Learning"
+      }
+    },
+    {
+      "id": "worship",
+      "name": {
+        "id": "Ibadah",
+        "en": "Worship"
+      }
+    },
+    {
+      "id": "productivity",
+      "name": {
+        "id": "Produktivitas",
+        "en": "Productivity"
+      }
+    }
+  ],
+  "statuses": [
+    {
+      "id": "stable",
+      "name": {
+        "id": "Rilis",
+        "en": "Released"
+      }
+    },
+    {
+      "id": "beta",
+      "name": {
+        "id": "Beta",
+        "en": "Beta"
+      }
+    },
+    {
+      "id": "closed",
+      "name": {
+        "id": "Uji tertutup",
+        "en": "Closed test"
+      }
+    },
+    {
+      "id": "web",
+      "name": {
+        "id": "Web",
+        "en": "Web"
+      }
+    }
+  ],
+  "apps": [
+    {
+      "id": "krida",
+      "name": "Krida",
+      "category": "games",
+      "status": {
+        "android": "stable",
+        "ios": "stable"
+      },
+      "detail": {
+        "id": "Permainan papan dan pesta bareng teman",
+        "en": "Board and party games with friends"
+      },
+      "icon": "https://ardeman.com/apps/icons/krida.png",
+      "links": {
+        "android": "https://play.google.com/store/apps/details?id=com.ardeman.krida",
+        "ios": "https://apps.apple.com/app/id6832093929",
+        "web": {
+          "id": "https://krida.ardeman.com/",
+          "en": "https://krida.ardeman.com/en/"
+        }
+      }
+    },
+    {
+      "id": "coba-lagi",
+      "name": "Coba Lagi",
+      "category": "learning",
+      "status": {
+        "android": "stable",
+        "ios": "stable"
+      },
+      "detail": {
+        "id": "Belajar coding sambil bermain",
+        "en": "Learn to code through play"
+      },
+      "icon": "https://ardeman.com/apps/icons/coba-lagi.png",
+      "links": {
+        "android": "https://play.google.com/store/apps/details?id=com.ardeman.cobalagi",
+        "ios": "https://apps.apple.com/app/id6823508005",
+        "web": {
+          "id": "https://cobalagi.ardeman.com/",
+          "en": "https://cobalagi.ardeman.com/"
+        }
+      }
+    },
+    {
+      "id": "bedug",
+      "name": "Bedug",
+      "category": "worship",
+      "status": {
+        "android": "closed",
+        "ios": "stable"
+      },
+      "detail": {
+        "id": "Jadwal salat, Al-Qur’an, dan zikir",
+        "en": "Prayer times, Quran and dhikr"
+      },
+      "icon": "https://ardeman.com/apps/icons/bedug.png",
+      "links": {
+        "ios": "https://apps.apple.com/app/id6824662589",
+        "web": {
+          "id": "https://bedug.ardeman.com/",
+          "en": "https://bedug.ardeman.com/en/"
+        }
+      }
+    },
+    {
+      "id": "bilah-aksara",
+      "name": "Bilah Aksara",
+      "category": "games",
+      "status": {
+        "android": "closed",
+        "ios": "closed"
+      },
+      "detail": {
+        "id": "Petualangan aksi dunia terbuka",
+        "en": "Open-world action adventure"
+      },
+      "icon": "https://ardeman.com/apps/icons/bilah-aksara.png",
+      "links": {
+        "web": {
+          "id": "https://bilahaksara.ardeman.com/",
+          "en": "https://bilahaksara.ardeman.com/"
+        }
+      }
+    },
+    {
+      "id": "catat-saja",
+      "name": "Catat Saja",
+      "category": "productivity",
+      "status": {
+        "android": "web",
+        "ios": "web"
+      },
+      "detail": {
+        "id": "Catatan, tugas, dan keuangan",
+        "en": "Notes, tasks and money"
+      },
+      "icon": "https://ardeman.com/apps/icons/catat-saja.png",
+      "links": {
+        "web": {
+          "id": "https://catatsaja.ardeman.com/",
+          "en": "https://catatsaja.ardeman.com/"
+        }
+      }
+    }
+  ]
+}

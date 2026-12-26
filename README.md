@@ -158,6 +158,7 @@ src/
   utils/                Experience dates, skill categories/icons, language colors
 public/
   linkedin/             Public profile content in CSV files
+  apps/                 App list and icons read by the other apps
   documents/            Generated current résumé PDF
   images/               Project screenshots, sharing card, and favicons
 scripts/                GitHub refresh, shared CSV helpers, LinkedIn/PDF exports, profile sync and tests
@@ -195,6 +196,27 @@ GitHub profile generators read `First Name` from the CSV. If changing identity,
 update those together.
 Everything under `public/`, including CSV files and the résumé, is publicly
 accessible after deployment. Keep only information intended for publication.
+
+### App list for the other apps
+
+[`public/apps/v1.json`](public/apps/v1.json) is published at
+`https://ardeman.com/apps/v1.json`. Ardeman's apps read it to show "More apps from
+Ardeman", so a change here reaches them without a store release. Krida uses it first.
+
+| Field                    | Meaning                                                                                                |
+| ------------------------ | ------------------------------------------------------------------------------------------------------ |
+| `categories`, `statuses` | Ids with their `id` (Indonesian) and `en` labels, shared by every app                                  |
+| `id`                     | Fixed app id; each app hides its own entry                                                             |
+| `category`               | A `categories` id, for filters                                                                         |
+| `status.android`, `.ios` | A `statuses` id: `stable` (in the store), `beta` (open test), `closed` (closed or alpha test) or `web` |
+| `icon`                   | Square PNG without rounded corners, 256 px, in `public/apps/icons/`                                    |
+| `links.android`, `.ios`  | Store page; leave it out until the app is listed there, and `links.web` opens instead                  |
+| `links.web`              | Website in both languages (repeat the address when there is only one)                                  |
+
+All links must be `https`. Apps keep downloaded icons by file name, so give a changed
+icon a new name (`bedug-2.png`). Only add optional fields to `v1.json`; a change that
+breaks installed apps needs a `v2.json` beside it. Check the file with
+`python3 -m json.tool public/apps/v1.json` before pushing.
 
 ### GitHub profile synchronization
 
