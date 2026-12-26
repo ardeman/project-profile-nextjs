@@ -106,13 +106,12 @@ export const projectDetails: TProjectDetails[] = [
     title: 'Bilah Aksara',
     linkLabel: 'View project',
     category: 'Story adventure',
-    summary:
-      'A story-driven pixel-art adventure set in the Acehnese sultanate.',
+    summary: 'A story-driven pixel-art adventure set on a fictional island.',
     technologies: ['Godot', 'GDScript', 'Android', 'iOS'],
     image: '/images/projects/bilahaksara.png',
     alt: 'Bilah Aksara landing page with pixel-art sunset, palm trees, and the game title over the water',
     problem:
-      'Tell an Acehnese historical adventure on phones, with sea battles and deck combat that stay readable as pixel art.',
+      'Tell a story-driven adventure on phones, with sea battles and deck combat that stay readable as pixel art.',
     contribution:
       'A Godot 4 game for Android and iOS: story chapters from Era 1 through the Golden Age, sea steering and cannon fire, and deck fights with attack, parry, and dodge, in Indonesian and English.',
     result:

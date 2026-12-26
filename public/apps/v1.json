@@ -131,7 +131,7 @@
       "category": "games",
       "status": {
         "android": "closed",
-        "ios": "closed"
+        "ios": "stable"
       },
       "detail": {
         "id": "Petualangan aksi dunia terbuka",
@@ -139,6 +139,7 @@
       },
       "icon": "https://ardeman.com/apps/icons/bilah-aksara.png",
       "links": {
+        "ios": "https://apps.apple.com/app/id6835906962",
         "web": {
           "id": "https://bilahaksara.ardeman.com/",
           "en": "https://bilahaksara.ardeman.com/"

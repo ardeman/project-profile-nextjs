@@ -8,7 +8,7 @@ export const localProjects: TGithubRepo[] = [
     name: 'project-bilahaksara-godot',
     html_url: '',
     description:
-      'Bilah Aksara — story-driven pixel-art adventure set in the Acehnese sultanate, built with Godot 4 for Android and iOS.',
+      'Bilah Aksara — story-driven pixel-art adventure set on a fictional island, built with Godot 4 for Android and iOS.',
     homepage: 'https://bilahaksara.ardeman.com',
     language: 'GDScript',
     topics: [
